@@ -1,0 +1,7 @@
+Diagnósticos SEO · 12 agencias de seguros · DataLab
+Versión 1.0 · 14 de diciembre de 2026
+
+Abre index.html en el navegador: lista los 12 informes con su nota y enlaza a cada uno.
+Cada informe es un archivo .html; las imágenes del rediseño están en la carpeta img/.
+Mantén la carpeta img/ junto a los .html para que las imágenes se vean.
+Las imágenes de rediseño son conceptos ilustrativos generados con IA (textos, precios y fotos de ejemplo).
